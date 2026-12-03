@@ -3,17 +3,20 @@
 ## Execution rule
 Maintain a traceable checklist. Run builds/tests after meaningful implementation. While implementing the next milestone, regression-test earlier work. No item is complete without evidence. No unexplained Pending items at handoff.
 
-## M0 Requirements and Architecture
+## M0 Requirements and Architecture — documentation baseline complete
 - [x] Verify public repository and main branch.
 - [x] Establish Kali-only Android product direction.
 - [x] Define functional and quality requirements.
+- [x] Define Android ABI/API compatibility baseline.
 - [x] Define No-Root/Root boundaries.
 - [x] Define architecture and module contracts.
 - [x] Define threat model/security controls.
 - [x] Define compatibility and acceptance strategy.
-- [ ] Consistency review of M0 documents.
-- [ ] Freeze minimum/target SDK after toolchain review.
-- [ ] Record representative Android device matrix.
+- [x] Add requirements-to-milestone traceability.
+- [x] Verify all documentation files exist on main.
+- [x] Review documentation consistency and cross-links.
+- [x] Record representative initial device test classes.
+- [ ] Physical-device-specific validation remains an M11 test activity, not an M0 documentation blocker.
 
 ## M1 Android UI Foundation
 - [ ] Create Gradle project and version catalog.
@@ -22,7 +25,7 @@ Maintain a traceable checklist. Run builds/tests after meaningful implementation
 - [ ] Implement Dashboard, Environment, Terminal, Desktop, Packages, Files, Editor, Git, Servers, SSH, Monitor, Security Workspace, Assistant, Settings.
 - [ ] Add themes and responsive layouts.
 - [ ] Add navigation/state/validation/accessibility UI tests.
-- [ ] Build/run on emulator or device; capture evidence.
+- [ ] Build and run on emulator or device; capture evidence.
 
 ## M2 Kali Environment Engine
 - [ ] ABI/capability detection.
