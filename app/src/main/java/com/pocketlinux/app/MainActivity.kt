@@ -3,13 +3,11 @@ package com.pocketlinux.app
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -21,18 +19,17 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Activity
+import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Lan
 import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.Monitor
-import androidx.compose.material.icons.filled.Package
+import androidx.compose.material.icons.filled.DesktopWindows
+import androidx.compose.material.icons.filled.Inventory2
 import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Terminal
-import androidx.compose.material.icons.filled.Wifi
 import androidx.compose.material.icons.filled.SmartToy
 import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.Cloud
@@ -41,7 +38,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.Divider
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -85,14 +82,14 @@ private val destinations = listOf(
     AppDestination("Dashboard", "Kali environment overview", Icons.Default.Home),
     AppDestination("Linux Systems", "Kali ARM64 environment", Icons.Default.Storage),
     AppDestination("Terminal", "Interactive shell sessions", Icons.Default.Terminal),
-    AppDestination("Desktop", "XFCE and optional LXQt", Icons.Default.Monitor),
-    AppDestination("Packages", "Kali APT package manager", Icons.Default.Package),
+    AppDestination("Desktop", "XFCE and optional LXQt", Icons.Default.DesktopWindows),
+    AppDestination("Packages", "Kali APT package manager", Icons.Default.Inventory2),
     AppDestination("File Manager", "Linux and permitted Android files", Icons.Default.Folder),
     AppDestination("Code Editor", "Edit and run development projects", Icons.Default.Code),
     AppDestination("Git Manager", "Repositories and version control", Icons.Default.AccountTree),
     AppDestination("Local Servers", "Local development services", Icons.Default.Cloud),
     AppDestination("SSH Remote", "Secure remote administration", Icons.Default.Lan),
-    AppDestination("System Monitor", "Android and Linux resource metrics", Icons.Default.Activity),
+    AppDestination("System Monitor", "Android and Linux resource metrics", Icons.Default.Speed),
     AppDestination("Security Workspace", "Authorized assessment projects", Icons.Default.Security),
     AppDestination("AI Assistant", "Explain, plan, and review commands", Icons.Default.SmartToy),
     AppDestination("Settings", "Appearance and environment preferences", Icons.Default.Settings)
@@ -147,7 +144,7 @@ private fun PocketLinuxApp(
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.padding(horizontal = 20.dp)
                 )
-                Divider(modifier = Modifier.padding(vertical = 12.dp))
+                HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
                 LazyColumn {
                     items(destinations) { destination ->
                         NavigationDrawerItem(
@@ -396,6 +393,7 @@ private fun FeatureScreen(
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SettingsScreen(
     darkTheme: Boolean,
