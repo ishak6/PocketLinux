@@ -19,13 +19,15 @@ Maintain a traceable checklist. Run builds/tests after meaningful implementation
 - [ ] Physical-device-specific validation remains an M11 test activity, not an M0 documentation blocker.
 
 ## M1 Android UI Foundation
-- [ ] Create Gradle project and version catalog.
-- [ ] Configure Kotlin, Compose, Material 3, Hilt, Room, DataStore.
-- [ ] Implement navigation and design system.
-- [ ] Implement Dashboard, Environment, Terminal, Desktop, Packages, Files, Editor, Git, Servers, SSH, Monitor, Security Workspace, Assistant, Settings.
-- [ ] Add themes and responsive layouts.
+- [x] Create initial Gradle project and version catalog.
+- [x] Configure Android Gradle Plugin, Kotlin, Compose, Material 3, and application manifest.
+- [x] Implement initial navigation drawer and 14 screen entry points.
+- [x] Implement initial Dashboard, Terminal preview, Root-mode safety notice, and Light/Dark theme toggle.
+- [ ] Add Hilt, Room, DataStore, persistent settings, and design-system module boundaries.
+- [ ] Complete all screen-specific UI states, forms, empty/error/loading states, and responsive layouts.
 - [ ] Add navigation/state/validation/accessibility UI tests.
 - [ ] Build and run on emulator or device; capture evidence.
+- [ ] Verify generated debug APK and upload CI artifact.
 
 ## M2 Kali Environment Engine
 - [ ] ABI/capability detection.
