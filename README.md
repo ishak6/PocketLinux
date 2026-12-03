@@ -23,6 +23,8 @@ PRoot provides a Kali userspace, not a new kernel or Android host-root privilege
 - Threat model: docs/security/THREAT-MODEL.md
 - Milestones: docs/roadmap/MILESTONES.md
 - M0 acceptance: docs/testing/M0-ACCEPTANCE.md
+- Requirements traceability: docs/testing/REQUIREMENTS-TRACEABILITY.md
+- Technical references: docs/references/TECHNICAL-REFERENCES.md
 
 ## Status
 M0 documentation is being established. No Android source code, working Linux runtime, APK, or device test is claimed yet.
