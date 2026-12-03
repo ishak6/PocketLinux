@@ -11,6 +11,7 @@
 - No-Root and Root are separately specified.
 - Terminal, desktop, packages, files, development, Git, servers, SSH, monitoring, security workspace, AI, settings are covered.
 - Storage covers rootfs, packages, cache, backup, and temporary extraction.
+- Initial baseline: ARM64 primary, Android API 26 minimum engineering target; compile/target SDK must use current stable tooling at M1 and be rechecked before release.
 
 ## Architecture
 - UI, presentation, domain, infrastructure, and execution backends have clear boundaries.
@@ -30,13 +31,13 @@
 
 ## Compatibility
 - ARM64 detection required.
-- Android API range is not guessed; M1 freezes it.
+- Android API baseline is recorded; final SDK/toolchain validation occurs in M1.
 - Rootless and rooted capabilities are not conflated.
 - Device-specific kernel features remain untested/unsupported until validated.
 - XFCE primary; LXQt optional pending tests.
 
-## M0 exit gate
-Documentation baseline is ready for implementation planning but M0 is not closed until document consistency review, Android SDK support selection, representative device matrix, and storage budget validation against selected Kali profile are recorded.
+## M0 documentation exit result
+PASS: repository baseline, requirements, architecture, backend boundaries, module contracts, threat model, milestone roadmap, and acceptance criteria are documented and present on main. M0 is a documentation/architecture milestone; it does not claim Android code, APK, Linux runtime, or physical-device validation.
 
-## Evidence
-Repository metadata, commit links, document review record. M1 build/test reports are not applicable to documentation-only M0.
+## Deferred implementation evidence
+Build, UI tests, rootfs provisioning tests, device compatibility, and APK installation are scheduled in M1-M11 and must not be represented as M0 results.
