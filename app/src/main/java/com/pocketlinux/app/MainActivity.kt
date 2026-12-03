@@ -103,10 +103,7 @@ class MainActivity : ComponentActivity() {
             MaterialTheme(
                 colorScheme = if (darkTheme) darkColorScheme() else lightColorScheme()
             ) {
-                PocketLinuxApp(
-                    darkTheme = darkTheme,
-                    onThemeChange = { darkTheme = it }
-                )
+                PocketLinuxApp(onThemeChange = { darkTheme = it })
             }
         }
     }
@@ -115,7 +112,6 @@ class MainActivity : ComponentActivity() {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun PocketLinuxApp(
-    darkTheme: Boolean,
     onThemeChange: (Boolean) -> Unit
 ) {
     var selected by remember { mutableStateOf("Dashboard") }
@@ -163,7 +159,6 @@ private fun PocketLinuxApp(
         }
     ) {
         Scaffold(
-            contentWindowInsets = WindowInsets(0),
             topBar = {
                 TopAppBar(
                     title = {
