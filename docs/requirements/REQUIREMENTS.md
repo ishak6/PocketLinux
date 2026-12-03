@@ -2,6 +2,12 @@
 
 Status: M0 baseline. Target: Android phones. Distribution: Kali Linux ARM64 userspace only.
 
+## Platform baseline
+- Primary ABI: arm64-v8a. Unsupported ABIs must receive a clear compatibility message.
+- Minimum Android baseline: API 26 (Android 8.0) as the initial engineering target; M1 must validate every dependency and revise only with documented reason.
+- Compile/target SDK: latest stable Android SDK available when the M1 build is created; target policy must be rechecked before release.
+- Rooted and unrooted devices are both supported as product modes, but feature availability is capability-based and device-specific.
+
 ## Goals
 1. Native Android app to provision, start, stop, back up, restore, repair, and remove Kali.
 2. Separate No-Root and optional Root execution modes.
